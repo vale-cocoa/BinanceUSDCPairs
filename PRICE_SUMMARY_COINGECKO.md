@@ -1,66 +1,66 @@
 # Crypto Prices (CoinGecko)
 
-**Last Updated:** 2026-12-06T07:56:58.863424Z
+**Last Updated:** 2026-12-06T16:50:11.299461Z
 
 **Source:** CoinGecko API
 
 ### 🟢 ADA/USDC
 
-- **Price:** $0.12
-- **24h Change:** +1.02%
-- **24h Volume:** $464,555,709
+- **Price:** $0.13
+- **24h Change:** +9.51%
+- **24h Volume:** $393,253,261
 
-### 🔴 AVAX/USDC
+### 🟢 AVAX/USDC
 
-- **Price:** $5.44
-- **24h Change:** -0.63%
-- **24h Volume:** $244,297,025
+- **Price:** $5.75
+- **24h Change:** +10.39%
+- **24h Volume:** $196,193,380
 
-### 🔴 BNB/USDC
+### 🟢 BNB/USDC
 
-- **Price:** $438.23
-- **24h Change:** -0.94%
-- **24h Volume:** $1,391,891,844
+- **Price:** $460.01
+- **24h Change:** +10.16%
+- **24h Volume:** $931,982,058
 
-### 🔴 BTC/USDC
+### 🟢 BTC/USDC
 
-- **Price:** $43,878.00
-- **24h Change:** -1.96%
-- **24h Volume:** $71,217,363,208
+- **Price:** $46,592.00
+- **24h Change:** +8.62%
+- **24h Volume:** $52,098,485,823
 
-### 🔴 DOGE/USDC
+### 🟢 DOGE/USDC
 
 - **Price:** $0.05
-- **24h Change:** -0.22%
-- **24h Volume:** $985,030,533
+- **24h Change:** +15.63%
+- **24h Volume:** $728,605,314
 
 ### 🟢 DOT/USDC
 
-- **Price:** $0.51
-- **24h Change:** +0.67%
-- **24h Volume:** $135,425,505
+- **Price:** $0.53
+- **24h Change:** +9.95%
+- **24h Volume:** $95,908,400
 
-### 🔴 ETH/USDC
+### 🟢 ETH/USDC
 
-- **Price:** $1,396.79
-- **24h Change:** -0.70%
-- **24h Volume:** $31,365,092,107
+- **Price:** $1,451.51
+- **24h Change:** +11.77%
+- **24h Volume:** $19,401,576,002
 
-### 🔴 LINK/USDC
+### 🟢 LINK/USDC
 
-- **Price:** $7.36
-- **24h Change:** -2.35%
-- **24h Volume:** $424,708,203
+- **Price:** $7.64
+- **24h Change:** +7.87%
+- **24h Volume:** $299,994,641
 
 ### 🟢 SOL/USDC
 
-- **Price:** $59.05
-- **24h Change:** +2.44%
-- **24h Volume:** $6,540,350,032
+- **Price:** $62.34
+- **24h Change:** +13.27%
+- **24h Volume:** $5,144,902,900
 
 ### 🟢 XRP/USDC
 
-- **Price:** $0.75
-- **24h Change:** +0.28%
-- **24h Volume:** $3,112,157,702
+- **Price:** $0.78
+- **24h Change:** +8.50%
+- **24h Volume:** $2,342,030,139
 
