@@ -1,66 +1,66 @@
 # Crypto Prices (CoinGecko)
 
-**Last Updated:** 2026-12-07T04:14:30.075259Z
+**Last Updated:** 2026-12-07T15:29:24.933854Z
 
 **Source:** CoinGecko API
 
-### 🟢 ADA/USDC
+### 🔴 ADA/USDC
 
 - **Price:** $0.13
-- **24h Change:** +5.92%
-- **24h Volume:** $269,329,125
+- **24h Change:** -0.29%
+- **24h Volume:** $243,668,047
 
-### 🟢 AVAX/USDC
+### 🔴 AVAX/USDC
 
-- **Price:** $5.72
-- **24h Change:** +4.79%
-- **24h Volume:** $150,380,663
+- **Price:** $5.64
+- **24h Change:** -1.56%
+- **24h Volume:** $140,600,314
 
-### 🟢 BNB/USDC
+### 🔴 BNB/USDC
 
-- **Price:** $458.57
-- **24h Change:** +4.48%
-- **24h Volume:** $800,132,030
+- **Price:** $450.80
+- **24h Change:** -1.56%
+- **24h Volume:** $886,866,966
 
 ### 🟢 BTC/USDC
 
-- **Price:** $47,138.00
-- **24h Change:** +6.96%
-- **24h Volume:** $45,349,153,940
+- **Price:** $47,124.00
+- **24h Change:** +0.87%
+- **24h Volume:** $46,625,547,859
 
-### 🟢 DOGE/USDC
+### 🔴 DOGE/USDC
 
 - **Price:** $0.05
-- **24h Change:** +8.58%
-- **24h Volume:** $605,305,120
+- **24h Change:** -0.96%
+- **24h Volume:** $552,801,395
 
-### 🟢 DOT/USDC
+### 🔴 DOT/USDC
 
 - **Price:** $0.52
-- **24h Change:** +2.25%
-- **24h Volume:** $76,161,169
+- **24h Change:** -3.52%
+- **24h Volume:** $77,179,056
 
 ### 🟢 ETH/USDC
 
-- **Price:** $1,467.45
-- **24h Change:** +5.63%
-- **24h Volume:** $15,235,437,903
+- **Price:** $1,455.82
+- **24h Change:** +1.03%
+- **24h Volume:** $14,576,273,895
 
-### 🟢 LINK/USDC
+### 🔴 LINK/USDC
 
-- **Price:** $7.60
-- **24h Change:** +2.66%
-- **24h Volume:** $238,283,299
+- **Price:** $7.49
+- **24h Change:** -2.07%
+- **24h Volume:** $227,096,102
 
-### 🟢 SOL/USDC
+### 🔴 SOL/USDC
 
-- **Price:** $61.26
-- **24h Change:** +3.94%
-- **24h Volume:** $4,124,592,745
+- **Price:** $61.12
+- **24h Change:** -1.18%
+- **24h Volume:** $3,867,395,763
 
 ### 🟢 XRP/USDC
 
-- **Price:** $0.78
-- **24h Change:** +4.54%
-- **24h Volume:** $1,977,943,474
+- **Price:** $0.79
+- **24h Change:** +0.66%
+- **24h Volume:** $1,999,184,961
 
