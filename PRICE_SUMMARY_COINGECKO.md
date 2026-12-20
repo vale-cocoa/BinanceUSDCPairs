@@ -1,66 +1,66 @@
 # Crypto Prices (CoinGecko)
 
-**Last Updated:** 2026-12-20T00:22:04.838618Z
+**Last Updated:** 2026-12-20T05:27:44.020635Z
 
 **Source:** CoinGecko API
 
-### 🟢 ADA/USDC
+### 🔴 ADA/USDC
 
 - **Price:** $0.13
-- **24h Change:** +0.58%
-- **24h Volume:** $196,642,553
+- **24h Change:** -2.99%
+- **24h Volume:** $175,230,125
 
-### 🟢 AVAX/USDC
+### 🔴 AVAX/USDC
 
-- **Price:** $6.13
-- **24h Change:** +0.98%
-- **24h Volume:** $95,926,142
+- **Price:** $6.00
+- **24h Change:** -2.15%
+- **24h Volume:** $98,402,955
 
-### 🟢 BNB/USDC
+### 🔴 BNB/USDC
 
-- **Price:** $452.32
-- **24h Change:** +1.98%
-- **24h Volume:** $367,407,717
+- **Price:** $448.42
+- **24h Change:** -0.86%
+- **24h Volume:** $266,380,800
 
-### 🟢 BTC/USDC
+### 🔴 BTC/USDC
 
-- **Price:** $46,842.00
-- **24h Change:** +2.37%
-- **24h Volume:** $19,377,705,492
+- **Price:** $46,314.00
+- **24h Change:** -1.27%
+- **24h Volume:** $16,234,892,426
 
-### 🟢 DOGE/USDC
+### 🔴 DOGE/USDC
 
 - **Price:** $0.05
-- **24h Change:** +4.07%
-- **24h Volume:** $379,479,395
+- **24h Change:** -0.13%
+- **24h Volume:** $317,057,769
 
-### 🟢 DOT/USDC
+### 🔴 DOT/USDC
 
-- **Price:** $0.60
-- **24h Change:** +2.23%
-- **24h Volume:** $45,121,263
+- **Price:** $0.59
+- **24h Change:** -0.47%
+- **24h Volume:** $40,159,352
 
-### 🟢 ETH/USDC
+### 🔴 ETH/USDC
 
-- **Price:** $1,558.73
-- **24h Change:** +2.46%
-- **24h Volume:** $8,317,704,326
+- **Price:** $1,540.30
+- **24h Change:** -0.87%
+- **24h Volume:** $6,553,946,561
 
-### 🟢 LINK/USDC
+### 🔴 LINK/USDC
 
-- **Price:** $7.88
-- **24h Change:** +0.07%
-- **24h Volume:** $142,213,305
+- **Price:** $7.82
+- **24h Change:** -1.69%
+- **24h Volume:** $116,602,139
 
-### 🟢 SOL/USDC
+### 🔴 SOL/USDC
 
-- **Price:** $59.98
-- **24h Change:** +3.39%
-- **24h Volume:** $2,420,100,206
+- **Price:** $59.12
+- **24h Change:** -1.23%
+- **24h Volume:** $1,862,365,073
 
-### 🟢 XRP/USDC
+### 🔴 XRP/USDC
 
-- **Price:** $0.79
-- **24h Change:** +2.17%
-- **24h Volume:** $1,166,060,552
+- **Price:** $0.78
+- **24h Change:** -1.47%
+- **24h Volume:** $951,933,387
 
