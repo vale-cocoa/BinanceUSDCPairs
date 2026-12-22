@@ -1,66 +1,66 @@
 # Crypto Prices (CoinGecko)
 
-**Last Updated:** 2026-12-22T15:40:07.927425Z
+**Last Updated:** 2026-12-22T21:02:08.181366Z
 
 **Source:** CoinGecko API
 
-### 🔴 ADA/USDC
+### 🟢 ADA/USDC
 
-- **Price:** $0.12
-- **24h Change:** -1.86%
-- **24h Volume:** $187,452,862
+- **Price:** $0.13
+- **24h Change:** +1.75%
+- **24h Volume:** $224,065,996
 
-### 🔴 AVAX/USDC
+### 🟢 AVAX/USDC
 
-- **Price:** $5.62
-- **24h Change:** -2.18%
-- **24h Volume:** $102,700,842
+- **Price:** $5.74
+- **24h Change:** +0.57%
+- **24h Volume:** $122,042,269
 
 ### 🟢 BNB/USDC
 
-- **Price:** $443.59
-- **24h Change:** +1.12%
-- **24h Volume:** $328,253,620
+- **Price:** $454.64
+- **24h Change:** +3.99%
+- **24h Volume:** $371,166,050
 
 ### 🟢 BTC/USDC
 
-- **Price:** $45,520.00
-- **24h Change:** +1.13%
-- **24h Volume:** $23,262,876,779
+- **Price:** $46,935.00
+- **24h Change:** +5.01%
+- **24h Volume:** $26,144,444,293
 
-### 🔴 DOGE/USDC
+### 🟢 DOGE/USDC
 
 - **Price:** $0.05
-- **24h Change:** -0.19%
-- **24h Volume:** $272,653,723
+- **24h Change:** +6.23%
+- **24h Volume:** $304,763,692
 
-### 🔴 DOT/USDC
+### 🟢 DOT/USDC
 
-- **Price:** $0.52
-- **24h Change:** -4.74%
-- **24h Volume:** $48,001,326
+- **Price:** $0.55
+- **24h Change:** +0.50%
+- **24h Volume:** $55,043,300
 
-### 🔴 ETH/USDC
+### 🟢 ETH/USDC
 
-- **Price:** $1,474.13
-- **24h Change:** -0.21%
-- **24h Volume:** $7,868,557,485
+- **Price:** $1,520.24
+- **24h Change:** +3.38%
+- **24h Volume:** $9,215,709,872
 
-### 🔴 LINK/USDC
+### 🟢 LINK/USDC
 
-- **Price:** $7.56
-- **24h Change:** -1.57%
-- **24h Volume:** $111,069,417
+- **Price:** $7.79
+- **24h Change:** +2.39%
+- **24h Volume:** $128,914,430
 
-### 🔴 SOL/USDC
+### 🟢 SOL/USDC
 
-- **Price:** $57.42
-- **24h Change:** -0.21%
-- **24h Volume:** $2,146,774,561
+- **Price:** $59.62
+- **24h Change:** +4.53%
+- **24h Volume:** $2,479,830,981
 
-### 🔴 XRP/USDC
+### 🟢 XRP/USDC
 
-- **Price:** $0.74
-- **24h Change:** -0.56%
-- **24h Volume:** $933,888,160
+- **Price:** $0.77
+- **24h Change:** +2.56%
+- **24h Volume:** $1,168,808,658
 
