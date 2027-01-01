@@ -1,66 +1,66 @@
 # Crypto Prices (CoinGecko)
 
-**Last Updated:** 2027-01-01T17:44:59.953793Z
+**Last Updated:** 2027-01-01T22:54:55.411595Z
 
 **Source:** CoinGecko API
 
-### 🟢 ADA/USDC
+### 🔴 ADA/USDC
 
-- **Price:** $0.13
-- **24h Change:** +4.99%
-- **24h Volume:** $296,647,967
+- **Price:** $0.12
+- **24h Change:** -2.00%
+- **24h Volume:** $293,591,074
 
-### 🟢 AVAX/USDC
+### 🔴 AVAX/USDC
 
-- **Price:** $5.69
-- **24h Change:** +4.03%
-- **24h Volume:** $102,996,868
+- **Price:** $5.43
+- **24h Change:** -1.94%
+- **24h Volume:** $110,357,383
 
-### 🟢 BNB/USDC
+### 🔴 BNB/USDC
 
-- **Price:** $465.43
-- **24h Change:** +0.87%
-- **24h Volume:** $417,647,327
+- **Price:** $450.76
+- **24h Change:** -2.91%
+- **24h Volume:** $438,474,250
 
-### 🟢 BTC/USDC
+### 🔴 BTC/USDC
 
-- **Price:** $49,229.00
-- **24h Change:** +0.09%
-- **24h Volume:** $16,804,201,377
+- **Price:** $47,557.00
+- **24h Change:** -4.07%
+- **24h Volume:** $18,171,422,452
 
-### 🟢 DOGE/USDC
+### 🔴 DOGE/USDC
 
-- **Price:** $0.05
-- **24h Change:** +1.11%
-- **24h Volume:** $221,421,689
+- **Price:** $0.04
+- **24h Change:** -5.58%
+- **24h Volume:** $290,762,627
 
-### 🟢 DOT/USDC
+### 🔴 DOT/USDC
 
-- **Price:** $0.54
-- **24h Change:** +4.33%
-- **24h Volume:** $50,865,430
+- **Price:** $0.51
+- **24h Change:** -2.19%
+- **24h Volume:** $51,740,936
 
-### 🟢 ETH/USDC
+### 🔴 ETH/USDC
 
-- **Price:** $1,621.32
-- **24h Change:** +2.42%
-- **24h Volume:** $5,719,320,671
+- **Price:** $1,563.37
+- **24h Change:** -2.71%
+- **24h Volume:** $6,172,678,040
 
-### 🟢 LINK/USDC
+### 🔴 LINK/USDC
 
-- **Price:** $7.60
-- **24h Change:** +3.77%
-- **24h Volume:** $151,181,542
+- **Price:** $7.25
+- **24h Change:** -3.03%
+- **24h Volume:** $166,586,129
 
-### 🟢 SOL/USDC
+### 🔴 SOL/USDC
 
-- **Price:** $61.10
-- **24h Change:** +2.92%
-- **24h Volume:** $1,477,428,114
+- **Price:** $58.99
+- **24h Change:** -1.93%
+- **24h Volume:** $1,559,700,509
 
-### 🟢 XRP/USDC
+### 🔴 XRP/USDC
 
-- **Price:** $0.75
-- **24h Change:** +2.67%
-- **24h Volume:** $733,154,639
+- **Price:** $0.73
+- **24h Change:** -1.57%
+- **24h Volume:** $748,424,328
 
